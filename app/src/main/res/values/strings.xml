@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">屏译</string>
+    <string name="accessibility_service_label">屏译 · 屏幕文字提取服务</string>
+    <string name="accessibility_service_description">用于快速读取当前屏幕上的可见文字及位置坐标，以便在悬浮球点击翻译时在原文上方显示译文卡片。不会上传或保存您的隐私数据（使用 AI 精翻模式时仅将当前屏幕文字发送至您配置的 Gemini API）。</string>
+    <string name="notification_channel_overlay">悬浮翻译服务</string>
+    <string name="notification_channel_capture">屏幕捕获服务（OCR）</string>
+    <string name="notification_overlay_title">屏译正在运行</string>
+    <string name="notification_overlay_text">单击悬浮球翻译当前屏幕，长按展开快捷菜单</string>
+    <string name="notification_capture_title">屏幕捕获已就绪（OCR 兜底）</string>
+    <string name="notification_capture_text">用于在无障碍无法读取文字时截取画面并本地识别</string>
+</resources>
